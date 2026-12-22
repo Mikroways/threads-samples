@@ -7,7 +7,7 @@ NUM=45
 def usage(err):
     print(">> ERROR: ",err)
     print("-s\tSecuencial")
-    print("-t\tTantos threads como CPUs (", os.cpu_count, ")")
+    print("-t\tTantos threads como CPUs (", os.cpu_count(), ")")
     sys.exit(1)
 
 def fib(n):
